@@ -12,8 +12,8 @@
       "repository": "map-zgca",
       "kind": "map",
       "id": "zgca",
-      "version": "1.2.0",
-      "sha256": "7bbc9d14d423cc3a7ffd125f752b152899876087e6761f30bdb1ae6b6ccae669"
+      "version": "1.2.1",
+      "sha256": "40af84c2bcff23810135e64440e6ce809af33ca572257da00d3a207f5810f217"
     },
     {
       "repository": "mode-kart",
