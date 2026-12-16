@@ -1,0 +1,8 @@
+{
+  "name": "campus-games-community",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "engines": { "node": ">=22.13" },
+  "scripts": { "test": "node --test tests/*.test.js && node build.mjs --check", "build": "node build.mjs" }
+}

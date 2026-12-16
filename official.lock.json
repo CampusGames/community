@@ -1,0 +1,26 @@
+{
+  "apiVersion": 1,
+  "packages": [
+    {
+      "repository": "map-whu",
+      "kind": "map",
+      "id": "whu",
+      "version": "1.0.0",
+      "sha256": "a0d298034072b7d3580d8d581933e8f52fd6d334a94294ebf4e37f2fd3f3a4ca"
+    },
+    {
+      "repository": "map-zgca",
+      "kind": "map",
+      "id": "zgca",
+      "version": "1.0.0",
+      "sha256": "9662c9f6ec49da0c0d8bf0ff28d2894682b66cdf1c8e496b2c1eb83f3f2e34f7"
+    },
+    {
+      "repository": "mode-royale",
+      "kind": "mode",
+      "id": "royale",
+      "version": "1.0.0",
+      "sha256": "0a84966097e78f02a92312565afb164509883e096c0094cc77e8c8b0e01daa06"
+    }
+  ]
+}
