@@ -16,6 +16,13 @@
       "sha256": "52394da776d05a7f5ab94301e2c0893117548caf6a6fd9aa1e4b695b077525c4"
     },
     {
+      "repository": "mode-kart",
+      "kind": "mode",
+      "id": "kart",
+      "version": "1.0.0",
+      "sha256": "ce2996606aa2b7569d342e4db77c2d0985a0159e06682f45c127f57c96f99109"
+    },
+    {
       "repository": "mode-royale",
       "kind": "mode",
       "id": "royale",
