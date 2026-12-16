@@ -23,6 +23,13 @@
       "sha256": "ce2996606aa2b7569d342e4db77c2d0985a0159e06682f45c127f57c96f99109"
     },
     {
+      "repository": "mode-pulse",
+      "kind": "mode",
+      "id": "pulse",
+      "version": "1.1.0",
+      "sha256": "9bb659a8ae3bbbf4141bc07563d378247172e85002a5097c8112b0af593590a5"
+    },
+    {
       "repository": "mode-royale",
       "kind": "mode",
       "id": "royale",
